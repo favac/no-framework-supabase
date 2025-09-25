@@ -36,6 +36,7 @@ jspm_packages/
 .env
 .env.test
 .env.production
+js/config.js
 
 # IDE files
 .vscode/

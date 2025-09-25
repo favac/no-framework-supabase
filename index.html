@@ -10,12 +10,17 @@
   <body>
     <div class="app-container">
       <header class="app-header">
-        <h1>No-Framework App</h1>
-        <nav class="main-nav">
-          <button class="nav-btn active" data-view="home">Home</button>
-          <button class="nav-btn" data-view="about">About</button>
-          <button class="nav-btn" data-view="tasks">Tasks</button>
-        </nav>
+        <div class="header-content">
+          <h1>No-Framework App</h1>
+          <nav class="main-nav">
+            <button class="nav-btn active" data-view="home">Home</button>
+            <button class="nav-btn" data-view="about">About</button>
+            <button class="nav-btn" data-view="tasks">Tasks</button>
+          </nav>
+          <div class="auth-section">
+            <!-- Will be populated by JavaScript based on auth state -->
+          </div>
+        </div>
       </header>
       
       <!-- Visual indicator for active HMR -->

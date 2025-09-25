@@ -41,14 +41,39 @@ body {
     box-shadow: var(--shadow);
 }
 
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
 .app-header h1 {
-    margin-bottom: 1rem;
+    margin: 0;
     font-size: 1.5rem;
 }
 
 .main-nav {
     display: flex;
     gap: 1rem;
+}
+
+.auth-section {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.auth-user {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.auth-user-email {
+    color: rgba(255, 255, 255, 0.9);
 }
 
 .nav-btn {
@@ -248,6 +273,11 @@ body {
         padding: 1rem;
     }
     
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
     .app-header h1 {
         font-size: 1.25rem;
     }
@@ -255,6 +285,16 @@ body {
     .main-nav {
         flex-wrap: wrap;
         gap: 0.5rem;
+    }
+    
+    .auth-section {
+        align-self: flex-end;
+    }
+    
+    .auth-user {
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.25rem;
     }
     
     #main-content {
